@@ -10,7 +10,7 @@ At CEA I work on AI development: retrieval-augmented generation (RAG) pipelines 
 
 - [grist_pipeline](https://github.com/Fingollfinn/grist_pipeline): data pipeline built on Grist during an internship at IR* Progedo, CNRS.
 - [Portfolio](https://fingollfinn.github.io/): personal website.
-- Remote Play server (repo coming soon): a web page on a Raspberry Pi (Flask, Docker) to manage my gaming PC remotely over Tailscale. From the page I can wake the PC, start Steam, pick a stream resolution and run health checks. A Python agent on the PC carries out each request.
+- [pi-remote-play](https://github.com/Fingollfinn/pi-remote-play): a web page on a Raspberry Pi (Flask, Docker) to manage my gaming PC remotely over Tailscale. From the page I can wake the PC, start Steam, pick a stream resolution and run health checks. A Python agent on the PC carries out each request.
 
 ## Stack
 
