@@ -1,22 +1,24 @@
-# Salut ! Je suis Antoine, étudiant en Science des Données.
+# Antoine Dot
 
-Je suis spécialisé dans le traitement de la donnée et le développement. Mon profil GitHub rassemble mes expérimentations personnelles, mes projets académiques et mes travaux professionnels.
+Data science student at Université Grenoble Alpes (BUT Science des Données, IUT2), working as a Data/AI apprentice at CEA (French Alternative Energies and Atomic Energy Commission).
 
-## En bref
+## Current work
 
-* 🔭 **Actuellement :** Étudiant en BUT Science des Données à l'IUT2 de Grenoble-Alpes.
-* 🎯 **Objectif :** À la recherche d'une alternance d'un an dans la Data, l'IA ou le développement logiciel.
-* 🌱 **Focus technique :** Conception de pipelines ETL, typage strict et tests automatisés.
-* 🐧 **Système :** Intéressé par l'écosystème Linux, je maintiens et documente mes configurations (*dotfiles*) sous CachyOS et Hyprland.
+At CEA I work on AI development: retrieval-augmented generation (RAG) pipelines and harnesses for LLM-based tools. This work is currently not public.
 
-## 🛠️ Technologies & Outils
+## Projects
 
-* **Data & Algorithmique :** Python, R (tidyverse), SQL, web scraping.
-* **Architecture & DevOps :** Docker, pytest, Git / GitLab.
-* **Web :** HTML, CSS, JavaScript.
+- [grist_pipeline](https://github.com/Fingollfinn/grist_pipeline): data pipeline built on Grist during an internship at IR* Progedo, CNRS.
+- [Portfolio](https://fingollfinn.github.io/): personal website.
+- Remote Play server (repo coming soon): a web page on a Raspberry Pi (Flask, Docker) to manage my gaming PC remotely over Tailscale. From the page I can wake the PC, start Steam, pick a stream resolution and run health checks. A Python agent on the PC carries out each request.
 
-## 📬 Me contacter
+## Stack
 
-* 🌐 [Mon Portfolio](https://fingollfinn.github.io/)
-* 💼 [LinkedIn](https://www.linkedin.com/in/antoine-dot-053016327)
-* ✉️ [dotantoine67280@gmail.com](mailto:dotantoine67280@gmail.com)
+- Data: Python, R (tidyverse), SQL, web scraping
+- Tooling: Docker, pytest, Git, GitLab
+- Web: HTML, CSS, JavaScript
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/antoine-dot-053016327)
+- [dotantoine67280@gmail.com](mailto:dotantoine67280@gmail.com)
